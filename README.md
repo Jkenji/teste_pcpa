@@ -22,7 +22,6 @@ Este projeto é uma aplicação de consumo da API TMDB **Next.js**
 
    ```bash
    git clone https://github.com/Jkenji/Streaming-Website.git
-   cd Streaming-Website
    ```
 
 2. Instale as dependências:
