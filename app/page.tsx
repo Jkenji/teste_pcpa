@@ -49,7 +49,6 @@ export default function Home() {
 
   return (
     <Box p={4} textAlign="center">
-      {/* LOGO / TITLE */}
       <Card
         sx={{
           display: "inline-flex",
@@ -113,7 +112,7 @@ export default function Home() {
         {filteredMovies.map((movie) => (
           <Link
             key={movie.id}
-            href={`/filme/${movie.id}`}
+            href={`/movie/${movie.id}`}
             style={{ textDecoration: "none", color: "inherit" }}
           >
             <Card

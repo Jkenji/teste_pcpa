@@ -118,7 +118,7 @@ export default function MovieDetail() {
       <Box textAlign="center">
         <Button
           component={Link}
-          href={`/assistir/${id}`}
+          href={`/watch/${id}`}
           variant="contained"
           sx={{
             color: "white",
